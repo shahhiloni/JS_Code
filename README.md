@@ -1,2 +1,2 @@
-# JS_Code
-All Methods and concept of Javascript
+# portfolio_project
+i used HTML and CSS in this project and make a my own portfolio website
